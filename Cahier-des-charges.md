@@ -107,3 +107,7 @@ Pour l'instant, aucun prototype n'a été mis en place .
 - Générer des rapports d'avancement, en format PDF ou Excel pour voir d'un coup les actions réalisées et les preuves traitées
 #### Recherche rapide 
 - Option pour effectuer une recherche par nom, type de preuve ou affaire
+
+## Lien avec le chatBot 
+https://chatgpt.com/g/g-OZOQnFjiS-dev-2-scott-detective/c/671612a1-6658-800f-a454-2cd62afc72fd 
+https://chatgpt.com/share/67161b1b-0cc4-8003-b18b-eb37e4e03afe 
