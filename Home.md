@@ -3,3 +3,4 @@
 ### Membres du groupe 
 - Guillaume Delferiere
 - Khasan Aktamirov
+- Hugo Noppe 
