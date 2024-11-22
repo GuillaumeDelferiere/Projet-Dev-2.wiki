@@ -7,3 +7,13 @@ Voici notre diagramme UML
 
 
 => Faire un texte explicatif des diagrammes pour le faire valider 
+
+- Une enquête peut contenir plusieurs preuves
+- Une enquête peut contenir plusieurs suspects 
+- Une enquête peut contenir plusieurs témoins
+
+- Un Superviseur hérite des données d'un utilisateurs 
+- Un expert scientifique hérite des données d'un utilisateurs 
+- Un enquêteur hérite des données d'un utilisateurs 
+- Un administrateur gère les différents utilisateurs présents 
+- La journalisation des actions va permettre d'enregistrer en temps et en heure les différentes actions qu'un utilisateur peut entreprendre 
