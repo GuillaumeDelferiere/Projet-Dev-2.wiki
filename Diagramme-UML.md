@@ -8,9 +8,9 @@ Voici notre diagramme UML
 
 => Faire un texte explicatif des diagrammes pour le faire valider 
 
-- Une enquête peut contenir plusieurs preuves
-- Une enquête peut contenir plusieurs suspects 
-- Une enquête peut contenir plusieurs témoins
+- Une enquête peut contenir plusieurs preuves et un preuve ne peut pas apparaitre plusieurs fois dans une enquête 
+- Une enquête peut contenir plusieurs suspects et un suspect ne peut pas apparaitre plusieurs fois dans une enquête
+- Une enquête peut contenir plusieurs témoins et un témoin ne peut pas apparaitre plusieurs fois dans une enquête
 
 - Un Superviseur hérite des données d'un utilisateurs 
 - Un expert scientifique hérite des données d'un utilisateurs 
