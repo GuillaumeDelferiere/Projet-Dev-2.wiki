@@ -6,13 +6,13 @@
 
 
 ###### Premier Diagramme
-- Une enquête peut contenir plusieurs preuves et un preuve ne peut pas apparaitre plusieurs fois dans une enquête 
+- Une enquête peut contenir plusieurs preuves et une preuve ne peut pas apparaitre plusieurs fois dans une enquête 
 - Une enquête peut contenir plusieurs suspects et un suspect ne peut pas apparaitre plusieurs fois dans une enquête
 - Une enquête peut contenir plusieurs témoins et un témoin ne peut pas apparaitre plusieurs fois dans une enquête
 
 ###### Deuxième Diagramme 
-- Un Superviseur hérite des données d'un utilisateurs 
-- Un expert scientifique hérite des données d'un utilisateurs 
-- Un enquêteur hérite des données d'un utilisateurs 
+- Un Superviseur hérite des données d'un utilisateur
+- Un expert scientifique hérite des données d'un utilisateur
+- Un enquêteur hérite des données d'un utilisateur
 - Un administrateur gère les différents utilisateurs présents 
-- La journalisation des actions va permettre d'enregistrer en temps et en heure les différentes actions qu'un utilisateur peut entreprendre 
+- La journalisation des actions va permettre d'enregistrer, en temps et en heure, les différentes actions qu'un utilisateur peut entreprendre 
