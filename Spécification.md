@@ -1,5 +1,5 @@
 ### Spécification de Guillaume 
-lien vers le fichier code : Specification/specification_Guillaume.py
+lien vers le fichier code : https://github.com/GuillaumeDelferiere/Projet-Dev-2/blob/main/Specification/specification_Guillaume.py
 
 ### Spécification de Khasan
 lien vers le fichier code
